@@ -6,7 +6,7 @@ authors:
     orcid: https://orcid.org/0009-0006-2649-0257
   - family-names: Do Tho
     given-names: Truong
-title: "FiberAggregationModel"
+title: "FiberAggregationModel Initial Release"
 version: v1.0
 doi: 10.5281/zenodo.25649919
 date-released: 2026-12-26
