@@ -105,7 +105,15 @@ def generate_cnt_network_pbc(
         else float(cluster_std_m)
     )
 
-    use_clusters = active_xi > 0.0 and num_clusters > 0 and sigma_cluster_m > 0.0
+    # Disable discrete spherical clusters when in dilute (xi == 0) or
+    # fully concentrated / percolated (xi >= 1) regimes.
+    is_concentrated = math.isclose(active_xi, 1.0, rel_tol=1e-9, abs_tol=1e-9)
+    use_clusters = (
+        active_xi > 0.0
+        and not is_concentrated
+        and num_clusters > 0
+        and sigma_cluster_m > 0.0
+    )
     cluster_centers = (
         rng.random((int(num_clusters), 3)) * box_length_m
         if use_clusters

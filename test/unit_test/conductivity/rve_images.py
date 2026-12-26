@@ -94,7 +94,7 @@ def main() -> None:
     regimes = [
         (
             "(a) Dilute ($\\Phi_1 = 0$)",
-            0.0010,
+            sample.concentrations[0],
             0.0,
             0,
             None,
@@ -102,7 +102,7 @@ def main() -> None:
             7,
         ),
         (
-            "(b) Aggregated ($\\Phi_1 > 0,\\ \\varphi_a < \\varphi_{\\mathrm{m},a}$)",
+            "(b) Aggregated ($0 < \\Phi_1 < 1,\\ \\varphi_a < \\varphi_{\\mathrm{m,a}}$)",
             sample.concentrations[1],
             0.60,
             3,
@@ -111,7 +111,7 @@ def main() -> None:
             12,
         ),
         (
-            "(c) Concentrated ($\\Phi_1 > 0,\\ \\varphi_a \\to \\varphi_{\\mathrm{m},a}$)",
+            "(c) Concentrated ($\\Phi_1 > 0,\\ \\varphi_a \\to \\varphi_{\\mathrm{m,a}}$)",
             sample.concentrations[2],
             0.0,
             0,
