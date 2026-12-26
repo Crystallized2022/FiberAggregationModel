@@ -89,4 +89,4 @@ pytest -s test/manual_test/conductivity_test.py
 
 ## Citation
 
-If you use this code or data in your research, please cite the accompanying manuscript and Zenodo archive
+If you use this code or data in your research, please cite the accompanying manuscript and Zenodo archive.
