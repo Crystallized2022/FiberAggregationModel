@@ -89,15 +89,4 @@ pytest -s test/manual_test/conductivity_test.py
 
 ## Citation
 
-If you use this code or data in your research, please cite the accompanying manuscript and Zenodo archive:
-
-```bibtex
-@software{fiber_aggregation_model_2026,
-  author       = {Hoang Tran Duy, Truong Do Tho},
-  title        = {Aggregation-Based Rheological and Conductivity Modeling of CNT Polymer Composites: Application to Poiseuille Flow and 3D Printing},
-  year         = {2026},
-  publisher    = {Zenodo},
-  version      = {v1.0},
-  doi          = {10.5281/zenodo.25649919}
-}
-```
+If you use this code or data in your research, please cite the accompanying manuscript and Zenodo archive
