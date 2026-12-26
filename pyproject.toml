@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fiber-aggregation-model"
+version = "1.0.0"
+description = "Multiscale rheology, extrusion flow, and percolation model for CNT-filled polymer composites"
+readme = "README.md"
+requires-python = ">=3.12"
+license = { file = "LICENSE" }
+
+[tool.setuptools.packages.find]
+include = ["fiber_aggregation*"]
+
+[tool.pytest.ini_options]
+pythonpath = [".", "fiber_aggregation"]
+testpaths = ["test"]
+markers = [
+    "manual: long-running calibration, sweep, and figure generation scripts",
+]
+addopts = "-ra -q"

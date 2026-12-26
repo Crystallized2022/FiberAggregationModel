@@ -1,0 +1,50 @@
+{
+    "metadata": {
+        "title": "PBSA",
+        "paper_name": "3D printable polybutylene-succinate-co-adipate carbon nanotube conductive nanocomposites Effect of shearing on electrical conductivity",
+        "matrix_name": "PBSA (PBE001, 110 \u00b0C)",
+        "cnt_name": "Nanocyl NC7000"
+    },
+    "geometry": {
+        "l_min": 1.5e-06,
+        "l_max": 1.5e-06,
+        "l_mean": 1.5e-06,
+        "d_min": 9.5e-09,
+        "d_max": 9.5e-09,
+        "d_mean": 9.5e-09,
+        "aspect_ratio_mean": 55.263157894736835,
+        "pre_processing_efficiency": 0.35,
+        "density_cnt": 1.8,
+        "density_matrix": 1.24
+    },
+    "concentrations": {
+        "is_vol_frac": true,
+        "concentrations_vol_frac": [
+            0.0034498108168261746,
+            0.006910387873383861,
+            0.013864042933810378,
+            0.027902790279027905
+        ]
+    },
+    "rheometer": {
+        "rheometer_type": "CAPILLARY",
+        "visc_rel_to_abs": false,
+        "shear_rate_min": 0.001,
+        "shear_rate_max": 10000.0
+    },
+    "bounoua_parameters": {
+        "attractive_force": 3.1067493648181283e-11,
+        "correction_factor": 0.002924167633277503,
+        "attractive_distance": 2.2e-09,
+        "hydrodynamic_distance": 8e-09,
+        "log10_rmse": 0.05926330165592881
+    },
+    "matrix_model": {
+        "type": "Cross",
+        "parameters": {
+            "zero_shear_rate": 1185.2125873953537,
+            "relaxation_time": 0.008264367416674646,
+            "shear_thinning_index": 0.3500786613589341
+        }
+    }
+}
