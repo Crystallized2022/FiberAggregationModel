@@ -1,5 +1,7 @@
 # Aggregation-Based Rheological and Conductivity Modeling of CNT Polymer Composites: Application to Poiseuille Flow and 3D Printing
 
+[![DOI](https://zenodo.org/badge/github/1512201659.svg)](https://doi.org/10.5281/zenodo.25649919)
+
 **Authors: Hoang Tran Duy and Truong Do Tho**
 
 This repository contains the numerical implementation, calibration datasets, and verification scripts for a multiphysics framework modeling shear-induced agglomerate breakup, nozzle Poiseuille flow, and RVE resistor network conductivity in carbon nanotube CNT polymer composites during Direct Extrusion Printing (DEP).
@@ -95,7 +97,7 @@ If you use this code or data in your research, please cite the accompanying manu
   title        = {Aggregation-Based Rheological and Conductivity Modeling of CNT Polymer Composites: Application to Poiseuille Flow and 3D Printing},
   year         = {2026},
   publisher    = {Zenodo},
-  version      = {1.0.0},
-  doi          = {10.5281/zenodo.XXXXXXX}
+  version      = {v1.0},
+  doi          = {10.5281/zenodo.25649919}
 }
 ```
