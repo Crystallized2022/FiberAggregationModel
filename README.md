@@ -58,6 +58,10 @@ Calibrates the neat matrix Cross parameters and attractive inter-tube force ($F_
 pytest -s test/manual_test/rheology_test.py
 ```
 
+<p align="center">
+  <img src="images/rheological_fitting.svg" alt="Rheological fitting" width="750">
+</p>
+
 ### Step 2: Nozzle Poiseuille Flow & Radial Microstructure
 Solves the finite-volume axial velocity $u(r)$, yield radius $r_Y/R$, and skinâ€“core aggregate profiles $\Phi_1(r), \varphi_a(r)$, verifies grid convergence, and exports radial flow profiles into `generated_model/PBSA/sweeps/constant_Q/` and `sweeps/constant_dP/`:
 
@@ -65,12 +69,21 @@ Solves the finite-volume axial velocity $u(r)$, yield radius $r_Y/R$, and skinâ€
 pytest -s test/manual_test/poiseuille_test.py
 ```
 
+<p align="center">
+  <img src="images/nozzle_flow.svg" alt="DEP nozzle" width="550">
+</p>
+
 ### Step 3: Resistor network & Sensitivity Analysis
 Evaluates 3D CNT resistor networks, calibrates interphase resistivity $\rho_{\mathrm{int}}$, ranks parameter sensitivity, and generates the conductivity validation and percolation threshold plots:
 
 ```bash
 pytest -s test/manual_test/conductivity_test.py
 ```
+
+<p align="center">
+  <img src="images/rve_regime.svg" alt="RVE regime" width="750">
+</p>
+
 
 ## Citation
 
